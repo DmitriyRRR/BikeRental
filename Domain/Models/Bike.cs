@@ -1,7 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel.DataAnnotations.Schema;
-using System.Text;
+﻿using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Domain.Models
 {
@@ -9,12 +6,15 @@ namespace Domain.Models
     {
         public int Id { get; set; }
         public string SerialNumber { get; set; }
-        public bool IsAvailable { get; set; }
+        public enum IsAvailable 
+        {
+            Available,
+            Rented,
+            Maintenance
+        }
 
-        [ForeignKey("Category")]
         public int CategoryId { get; set; }
 
-        [ForeignKey("Location")]
-        public int LocationId { get; set; } = 0;
+        public int LocationId { get; set; }
     }
 }

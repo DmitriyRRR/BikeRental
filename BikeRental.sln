@@ -3,9 +3,13 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 18
 VisualStudioVersion = 18.13.12503.80 stable
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BikeRental", "BikeRental\BikeRental.csproj", "{59838642-0D97-45BD-A53E-881538202186}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BikeRentalApi", "BikeRental\BikeRentalApi.csproj", "{59838642-0D97-45BD-A53E-881538202186}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Domain", "Domain\Domain.csproj", "{1F196435-7D76-4823-AA01-D7535C20B55B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Application", "Application\Application.csproj", "{89A46A88-2662-4768-85BF-70CE7E016B8D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Infrastructure", "Infrastructure\Infrastructure.csproj", "{BFC5E324-4737-45CD-ABCF-32B1A7898018}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -21,6 +25,14 @@ Global
 		{1F196435-7D76-4823-AA01-D7535C20B55B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{1F196435-7D76-4823-AA01-D7535C20B55B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{1F196435-7D76-4823-AA01-D7535C20B55B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{89A46A88-2662-4768-85BF-70CE7E016B8D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{89A46A88-2662-4768-85BF-70CE7E016B8D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{89A46A88-2662-4768-85BF-70CE7E016B8D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{89A46A88-2662-4768-85BF-70CE7E016B8D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BFC5E324-4737-45CD-ABCF-32B1A7898018}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFC5E324-4737-45CD-ABCF-32B1A7898018}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFC5E324-4737-45CD-ABCF-32B1A7898018}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFC5E324-4737-45CD-ABCF-32B1A7898018}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
