@@ -1,4 +1,5 @@
 ﻿using Domain.Models;
+using Domain.Enums;
 using Microsoft.EntityFrameworkCore;
 
 namespace Infrastructure
@@ -14,6 +15,27 @@ namespace Infrastructure
 
         public AppDbContext(DbContextOptions<AppDbContext> options) : base(options)
         {
+        }
+
+        protected override void OnModelCreating(ModelBuilder modelBuilder)
+        {
+            base.OnModelCreating(modelBuilder);
+
+            modelBuilder.Entity<Bike>(entity =>
+            {
+                entity.ToTable(t => t.HasCheckConstraint(
+                    "CK_Bike_Status_Allowed",
+                    $"\"Status\" IN ({(int)Status.Avaliable}, {(int)Status.Rented}, {(int)Status.Maintenance})"
+                    ));
+            });
+
+            modelBuilder.Entity<Employee>(entity =>
+            {
+                entity.ToTable(t => t.HasCheckConstraint(
+                    "CK_Employee_Status_Allowed",
+                    $"\"Status\" IN ({(int)Status.Active}, {(int)Status.InActive})"
+                    ));
+            });
         }
     }
 }

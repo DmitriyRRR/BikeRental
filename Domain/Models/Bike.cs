@@ -1,4 +1,6 @@
-﻿using System.ComponentModel.DataAnnotations.Schema;
+﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
+using Domain.Enums;
 
 namespace Domain.Models
 {
@@ -6,12 +8,10 @@ namespace Domain.Models
     {
         public int Id { get; set; }
         public string SerialNumber { get; set; }
-        public enum IsAvailable 
-        {
-            Available,
-            Rented,
-            Maintenance
-        }
+
+        [AllowedValues(Status.Avaliable, Status.Rented, Status.Maintenance, 
+            ErrorMessage = "Invalid status value. Only 'Avaliable', 'Rented', or 'Maintenance' are allowed.")]
+        public Status Status { get; set; }
 
         public int CategoryId { get; set; }
 
