@@ -10,9 +10,6 @@ namespace Domain.Models
         public string LastName { get; set; }
         public string Email { get; set; }
         public int LocationId { get; set; }
-
-        [AllowedValues(Status.Active, Status.InActive, 
-            ErrorMessage = "Invalid status value. Only 'Active' or 'InActive' are allowed.")]
-        public Status IsActive { get; set; }
+        public bool IsActive { get; set; }
     }
 }

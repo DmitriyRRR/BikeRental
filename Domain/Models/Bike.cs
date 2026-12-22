@@ -9,8 +9,8 @@ namespace Domain.Models
         public int Id { get; set; }
         public string SerialNumber { get; set; }
 
-        [AllowedValues(Status.Avaliable, Status.Rented, Status.Maintenance, 
-            ErrorMessage = "Invalid status value. Only 'Avaliable', 'Rented', or 'Maintenance' are allowed.")]
+        [AllowedValues(Status.Available, Status.Rented, Status.Maintenance, 
+            ErrorMessage = "Invalid status value. Only 'Available', 'Rented', or 'Maintenance' are allowed.")]
         public Status Status { get; set; }
 
         public int CategoryId { get; set; }

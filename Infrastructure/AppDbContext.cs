@@ -25,15 +25,7 @@ namespace Infrastructure
             {
                 entity.ToTable(t => t.HasCheckConstraint(
                     "CK_Bike_Status_Allowed",
-                    $"\"Status\" IN ({(int)Status.Avaliable}, {(int)Status.Rented}, {(int)Status.Maintenance})"
-                    ));
-            });
-
-            modelBuilder.Entity<Employee>(entity =>
-            {
-                entity.ToTable(t => t.HasCheckConstraint(
-                    "CK_Employee_Status_Allowed",
-                    $"\"Status\" IN ({(int)Status.Active}, {(int)Status.InActive})"
+                    $"\"Status\" IN ({(int)Status.Available}, {(int)Status.Rented}, {(int)Status.Maintenance})"
                     ));
             });
         }
